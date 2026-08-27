@@ -5,6 +5,7 @@ DroneTV is a modern, responsive website concept designed for exploring drone tec
 The project focuses on creating a professional dark-themed interface with a yellow accent color, interactive components, responsive layouts, and subtle 3D effects.
 
 ## 🌐 Live Preview
+[https://poulami-sudo.github.io/Dronetv-website/]
 
 
 
