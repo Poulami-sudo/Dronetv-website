@@ -13,7 +13,7 @@ The DroneTV website was designed in Figma with a modern, responsive interface fo
 
 ### Desktop Design
 
-![DroneTV Desktop UI/UX Design](UI-UX-Design/DroneTV Desktop.png)
+![DroneTV Desktop UI/UX Design](UI-UX-Design/DroneTV-Desktop.png)
 
 
 
