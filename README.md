@@ -7,6 +7,14 @@ The project focuses on creating a professional dark-themed interface with a yell
 ## 🌐 Live Preview
 [https://poulami-sudo.github.io/Dronetv-website/]
 
+## 🎨 UI/UX Design
+
+The DroneTV website was designed in Figma with a modern, responsive interface focused on clear navigation, visual hierarchy, and user-friendly interactions.
+
+### Desktop Design
+
+![DroneTV Desktop UI/UX Design](UI-UX-Design/DroneTV Desktop.png)
+
 
 
 ## 📌 Project Overview
